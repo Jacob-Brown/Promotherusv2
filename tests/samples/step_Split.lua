@@ -1,0 +1,1 @@
+local F=function(F)local C,J=F[#F],""for z=1,#C,1 do J=J..C[F[z]]end return J end local C="Hello"local function J(F,C)return F+C end local z=J(2,3)if z>4 then print(C..(F({2;1,3;{"ld! t";", Wor";"otal="}})..z))else print("small")end for F=1,3,1 do print(F)end local e={x=10,y=20}print(e.x+e.y)

@@ -1,0 +1,1 @@
+local a="Hello"local function F(a,F,...)return a+F end local Y=F(2,3)if Y>4 then print(a..(", World! total="..Y))else print("small")end for a=1,3,1 do print(a)end local i={x=10;y=20}print(i.x+i.y)

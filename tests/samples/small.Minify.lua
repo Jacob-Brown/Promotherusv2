@@ -1,0 +1,1 @@
+local C="Hello"local function K(C,K)return C+K end local f=K(2,3)if f>4 then print(C..(", World! total="..f))else print("small")end for C=1,3,1 do print(C)end local m={x=10,y=20}print(m.x+m.y)
