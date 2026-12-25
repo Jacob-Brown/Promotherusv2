@@ -1,0 +1,13 @@
+[package]
+name = "promotherusv2"
+version = "0.1.0"
+edition = "2021"
+build = "build.rs"
+description = "A command-line deobfuscator for Prometheus-obfuscated Lua"
+license = "MIT"
+
+[[bin]]
+name = "promotherusv2"
+path = "src/main.rs"
+
+[dependencies]
